@@ -1,0 +1,15 @@
+[EN]
+This project uses third party models to help with modelling accurately and more easily. Following is a list of third party models used and their use case.
+28BYJ-48+ULN2003A Step Motor Module for Arduino | https://grabcad.com/library/28byj-48-uln2003a-step-motor-module-for-arduino-1 | Used to help with designing a space for the motor controller.
+DS3231 RTC Module | https://grabcad.com/library/ds3231-rtc-module-1 | Used to help with making space inside the box for the RTC module.
+Rotary Encoder | https://grabcad.com/library/rotary-encoder-1/details?folder_id=2273653 | Used to design a space with screw holes and dial for the rotary encoder.
+ESP32 Dev Kit V1 | https://grabcad.com/library/esp32-dev-kit-v1-1 | Used to design a space inside the box for the ESP-32 board I used.
+Stepper Motor + Board case | https://makerworld.com/en/models/3067310-stepper-motor-board-case?from=search#profileId-3452551 | Printed to serve as an enclosure for the motor.
+
+[CZ]
+Tento projekt používá modely třetí strany, aby mi umožnil modelovat přesněji a jednodušeji. Následuje seznam použitých 3D modelů třetí strany a jejich využití v projektu.
+28BYJ-48+ULN2003A Step Motor Module for Arduino | https://grabcad.com/library/28byj-48-uln2003a-step-motor-module-for-arduino-1 | Využit pro návrh místa pro ovladač motoru.
+DS3231 RTC Module | https://grabcad.com/library/ds3231-rtc-module-1 | Použit pro návrh místa pro modul RTC hodin.
+Rotary Encoder | https://grabcad.com/library/rotary-encoder-1/details?folder_id=2273653 | Využit pro návrh místa a násadky pro rotační enkodér.
+ESP32 Dev Kit V1 | https://grabcad.com/library/esp32-dev-kit-v1-1 | Použit pro návrh místa pro ESP-32 desku, kterou jsem v projektu použil.
+Stepper Motor + Board case | https://makerworld.com/en/models/3067310-stepper-motor-board-case | Vytisknuto, aby to sloužilo jako místo pro namontování motoru.
