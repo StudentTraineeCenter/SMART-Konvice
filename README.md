@@ -511,7 +511,6 @@ Ovládání probíhá rotačním enkodérem KY-040 (otáčením se pohybujete / 
 ### [EN]
 
 - **Serial Debugging (`115200` baud):** The firmware prints the averaged temperature reading to Serial. Sending `0`–`4` followed by Enter switches screens; sending a larger integer rotates the stepper motor by that many degrees for calibration.
-- **Display Backlight (`BLK`):** The firmware defines `TFT_BLK 2`, so connect the display's `BLK` pin to `GPIO 2` (or tie it to `3V3` if you prefer an always-on backlight and don't drive it in software).
 - **Motor Polarity & Angle:** If your kettle's switch moves in the opposite direction or needs a different travel angle, adjust `-30` / `30` in `startBrewing()` and `stopBrewing()` in [`firmware/code/main-fw.ino`](firmware/code/main-fw.ino).
 - **Volatility:** Custom programs and schedules are stored in RAM (initialized in `setup()`), so they reset to defaults on power loss.
 - **Safety:** This project interfaces with an external **5V DC supply** and a mechanical switch actuator—avoid modifying the kettle's internal mains wiring. Keep low-voltage electronics dry and away from steam.
@@ -519,7 +518,6 @@ Ovládání probíhá rotačním enkodérem KY-040 (otáčením se pohybujete / 
 ### [CZ]
 
 - **Ladění přes sériovou linku (`115200` baud):** Firmware vypisuje průměrovanou naměřenou teplotu na sériový port. Odesláním čísla `0`–`4` a Enteru přepnete obrazovku; odesláním většího celého čísla otočíte krokovým motorem o daný počet stupňů pro kalibraci.
-- **Podsvícení displeje (`BLK`):** Firmware definuje `TFT_BLK 2`, takže připojte pin `BLK` displeje na `GPIO 2` (nebo přímo na `3V3`, pokud chcete podsvícení trvale zapnuté bez řízení softwarem).
 - **Směr a úhel motoru:** Pokud se vypínač vaší konvice pohybuje opačným směrem nebo vyžaduje jiný zdvih, upravte hodnoty `-30` / `30` ve funkcích `startBrewing()` a `stopBrewing()` v souboru [`firmware/code/main-fw.ino`](firmware/code/main-fw.ino).
 - **Uložení dat:** Vlastní programy a plány jsou uloženy pouze v RAM (inicializují se v `setup()`), takže se po odpojení napájení vrátí do výchozího stavu.
 - **Bezpečnost:** Tento projekt využívá externí **5V DC zdroj** a mechanické ovládání vypínače — nezasahujte do vnitřních síťových rozvodů konvice. Nízkonapěťovou elektroniku udržujte v suchu a mimo přímou páru.
