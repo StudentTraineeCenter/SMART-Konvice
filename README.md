@@ -393,7 +393,7 @@ Print the enclosure and actuator parts from `3d-model/`:
   - [`3d-model/motor/motorstand.stl`](3d-model/motor/motorstand.stl) — motor stand
   - [`3d-model/motor/kettle-actuator-bottom.stl`](3d-model/motor/kettle-actuator-bottom.stl) — bottom actuator part
   - [`3d-model/motor/kettle-actuator-top.stl`](3d-model/motor/kettle-actuator-top.stl) — top actuator part
-- **Optional third-party motor & driver case:**
+- **Third-party motor case:**
   - [Stepper Motor + Board case on MakerWorld](https://makerworld.com/en/models/3067310-stepper-motor-board-case?from=search#profileId-3452551) *(see [`3d-model/3rd-party-models.txt`](3d-model/3rd-party-models.txt) for all third-party credits)*
 
 #### 2. Wiring & Assembly
@@ -456,7 +456,7 @@ Vytiskněte díly krabičky a mechanismu ze složky `3d-model/`:
   - [`3d-model/motor/motorstand.stl`](3d-model/motor/motorstand.stl) — stojánek motoru
   - [`3d-model/motor/kettle-actuator-bottom.stl`](3d-model/motor/kettle-actuator-bottom.stl) — spodní díl táhla/páčky
   - [`3d-model/motor/kettle-actuator-top.stl`](3d-model/motor/kettle-actuator-top.stl) — horní díl táhla/páčky
-- **Volitelná krabička třetí strany pro motor a řadič:**
+- **Krabička třetí strany pro motor:**
   - [Stepper Motor + Board case na MakerWorld](https://makerworld.com/en/models/3067310-stepper-motor-board-case?from=search#profileId-3452551) *(všechny zdroje modelů třetích stran najdete v [`3d-model/3rd-party-models.txt`](3d-model/3rd-party-models.txt))*
 
 #### 2. Zapojení a montáž
